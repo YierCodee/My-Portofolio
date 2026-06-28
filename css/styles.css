@@ -1,0 +1,233 @@
+/* ============================================
+   Stitch Design System: "Vibrant Bento"
+   Extracted from: Modern Bento Portfolio Redesign
+   Project ID: 9332047168663010417
+   ============================================ */
+
+/* === Google Fonts === */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+/* === Base Reset === */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #1b1b1b;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* === Stitch Bento Card Component ===
+   Source: screen_bento.html (Project 9332047168663010417)
+   Rule: 3px solid border + 24px radius + hover hard shadow */
+.bento-card {
+    border: 3px solid #1b1b1b;
+    border-radius: 24px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    background: #ffffff;
+    overflow: hidden;
+    position: relative;
+}
+
+.bento-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0px #000000;
+}
+
+/* === Stitch Sticker Component ===
+   Decorative floating badge that breaks card boundaries */
+.sticker {
+    position: absolute;
+    z-index: 10;
+    padding: 8px 16px;
+    border: 3px solid #1b1b1b;
+    border-radius: 12px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+/* === Stitch Hard Shadow ===
+   Non-blurred offset shadow (brutalist depth) */
+.hard-shadow {
+    box-shadow: 4px 4px 0px #000000;
+}
+
+.hard-shadow-lg {
+    box-shadow: 8px 8px 0px #000000;
+}
+
+/* === Stitch Brutalist Button ===
+   Rule: 3px border + hard shadow on hover */
+.btn-brutalist {
+    border: 3px solid #1b1b1b;
+    padding: 12px 24px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.btn-brutalist:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0px #000000;
+}
+
+.btn-brutalist:active {
+    transform: translate(0, 0);
+    box-shadow: none;
+}
+
+/* Primary CTA — Stitch primary-container token #fde047 */
+.btn-primary {
+    background-color: #fde047;
+    color: #1b1b1b;
+}
+
+/* Secondary / Ghost Button */
+.btn-secondary {
+    background-color: #ffffff;
+    color: #1b1b1b;
+}
+
+/* Mint Button — Stitch secondary-container #80f9c8 */
+.btn-mint {
+    background-color: #80f9c8;
+    color: #002115;
+}
+
+/* === Stitch Timeline ===
+   For Education section vertical timeline */
+.timeline-line {
+    width: 3px;
+    background-color: #1b1b1b;
+}
+
+/* === Feature Icon Box === */
+.icon-box {
+    width: 48px;
+    height: 48px;
+    border: 3px solid #1b1b1b;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 4px 4px 0px #000000;
+    flex-shrink: 0;
+}
+
+/* === Section Header === */
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 48px;
+}
+
+/* === Skill Tag (Chip) === */
+.skill-tag {
+    border: 2px solid #1b1b1b;
+    border-radius: 9999px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: 'Inter', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.skill-tag:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 2px 2px 0px #000000;
+}
+
+/* === Contact Input === */
+.contact-input {
+    width: 100%;
+    background-color: #ffffff;
+    border: 3px solid #1b1b1b;
+    border-radius: 24px;
+    padding: 16px 24px;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #1b1b1b;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    outline: none;
+}
+
+.contact-input::placeholder {
+    color: #7d7761;
+    opacity: 0.7;
+}
+
+.contact-input:focus {
+    border-color: #fde047;
+    box-shadow: 0 0 0 4px rgba(253, 224, 71, 0.3);
+}
+
+/* === Mobile Menu === */
+#mobile-menu {
+    transition: transform 0.3s ease;
+}
+
+/* === FAB Scroll Top === */
+#scrollTopBtn {
+    transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+#scrollTopBtn:hover {
+    transform: translateY(-4px);
+}
+
+/* === Toast Notification === */
+#toast {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* === Material Symbols === */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    line-height: 1;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.material-symbols-filled {
+    font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+/* === Utility: No Scrollbar === */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* === Animation: Sticker shake on hover === */
+@keyframes sticker-pop {
+    0% { transform: rotate(0deg) scale(1); }
+    50% { transform: rotate(-5deg) scale(1.08); }
+    100% { transform: rotate(0deg) scale(1); }
+}
+
+/* === Responsive Helpers === */
+@media (max-width: 768px) {
+    .bento-card { border-radius: 16px; }
+    .sticker { font-size: 9px; padding: 6px 10px; }
+}
